@@ -1,0 +1,62 @@
+{
+  "region": "brazil",
+  "topology": "mesh",
+  "sweep": "db",
+  "n_query": 20,
+  "data": [
+    {
+      "x": "1,000",
+      "algo": "MPJ",
+      "time_s": 2.429861499927938,
+      "timed_out": false
+    },
+    {
+      "x": "1,000",
+      "algo": "MSJ",
+      "time_s": 1.9476016000844538,
+      "timed_out": false
+    },
+    {
+      "x": "1,000",
+      "algo": "ESPM",
+      "time_s": 2.4275476000038907,
+      "timed_out": false
+    },
+    {
+      "x": "10,000",
+      "algo": "MPJ",
+      "time_s": 300.0,
+      "timed_out": true
+    },
+    {
+      "x": "10,000",
+      "algo": "MSJ",
+      "time_s": 122.0672576999059,
+      "timed_out": false
+    },
+    {
+      "x": "10,000",
+      "algo": "ESPM",
+      "time_s": 120.7742723999545,
+      "timed_out": true
+    },
+    {
+      "x": "50,000",
+      "algo": "MPJ",
+      "time_s": 301.35383159993216,
+      "timed_out": true
+    },
+    {
+      "x": "50,000",
+      "algo": "MSJ",
+      "time_s": 1800.6309739999706,
+      "timed_out": true
+    },
+    {
+      "x": "50,000",
+      "algo": "ESPM",
+      "time_s": 121.12921839999035,
+      "timed_out": true
+    }
+  ]
+}

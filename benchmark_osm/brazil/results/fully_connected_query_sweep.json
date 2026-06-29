@@ -1,0 +1,62 @@
+{
+  "region": "brazil",
+  "topology": "fully_connected",
+  "sweep": "query",
+  "db_size": 1000,
+  "data": [
+    {
+      "x": "20",
+      "algo": "MPJ",
+      "time_s": 1.1046459999633953,
+      "timed_out": false
+    },
+    {
+      "x": "20",
+      "algo": "MSJ",
+      "time_s": 1.0419753000605851,
+      "timed_out": false
+    },
+    {
+      "x": "20",
+      "algo": "ESPM",
+      "time_s": 2.157089599990286,
+      "timed_out": false
+    },
+    {
+      "x": "40",
+      "algo": "MPJ",
+      "time_s": 2.338696099934168,
+      "timed_out": false
+    },
+    {
+      "x": "40",
+      "algo": "MSJ",
+      "time_s": 2.001748300041072,
+      "timed_out": false
+    },
+    {
+      "x": "40",
+      "algo": "ESPM",
+      "time_s": 4.31190579989925,
+      "timed_out": false
+    },
+    {
+      "x": "60",
+      "algo": "MPJ",
+      "time_s": 0.3030265999259427,
+      "timed_out": false
+    },
+    {
+      "x": "60",
+      "algo": "MSJ",
+      "time_s": 0.5804824999067932,
+      "timed_out": false
+    },
+    {
+      "x": "60",
+      "algo": "ESPM",
+      "time_s": 0.2592208000132814,
+      "timed_out": false
+    }
+  ]
+}

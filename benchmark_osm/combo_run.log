@@ -1,0 +1,89 @@
+========================================================================
+RUN: region=synthetic db_size=2000 db_shape=fully_connected query_size=10 query_shape=mesh db_n_labels=None findability=None
+========================================================================
+
+  region=synthetic  DB=2,000 (shape=fully_connected)  Q=10 (shape=mesh)  edges=20  200 obj/kw  timeout=1800s
+  0  0.0019s
+  0  0.0020s
+  [ESPM] ...  0  0.2293s
+
+========================================================================
+RUN: region=synthetic db_size=3000 db_shape=scale_free query_size=8 query_shape=fully_connected db_n_labels=None findability=2
+========================================================================
+  WARNING: query_findability_score=2 could not be achieved for a 8-node fully_connected query -- the best candidate found has an estimated match ceiling of only 0 (the minimum, across the pattern's 28 edges, of spatially-valid candidate-pair counts -- a complete match needs every edge satisfied at once, so the true count can only be lower). This combination is likely infeasible for real spatial data; consider a smaller query_size and/or a lower query_findability_score. Proceeding with the best pattern found -- expect 0 or very few matches.
+
+  region=synthetic  DB=3,000 (shape=scale_free)  Q=8 (shape=fully_connected)  edges=28  375 obj/kw  timeout=1800s
+  0  0.0119s
+  0  0.0145s
+  [ESPM] ...  0  0.7530s
+
+========================================================================
+RUN: region=maryland db_size=1000 db_shape=mesh query_size=12 query_shape=scale_free db_n_labels=None findability=None
+========================================================================
+
+  region=maryland  DB=1,000 (shape=mesh)  Q=12 (shape=scale_free)  edges=21  83 obj/kw  timeout=1800s
+  0  0.1752s
+  0  0.1146s
+  [ESPM] ...  0  0.4008s
+
+========================================================================
+RUN: region=maryland db_size=2000 db_shape=fully_connected query_size=8 query_shape=mesh db_n_labels=10 findability=None
+========================================================================
+  db_n_labels=10: source pool restricted from 69,103 to 36,499 objects (only the top-10 most frequent labels survive)
+
+  region=maryland  DB=2,000 (shape=fully_connected, 10 labels)  Q=8 (shape=mesh)  edges=16  250 obj/kw  timeout=1800s
+  10 (cap)  1.1053s
+  10 (cap)  0.9335s
+  [ESPM] ...  10 (cap)  76.4457s
+
+========================================================================
+RUN: region=maryland db_size=3000 db_shape=scale_free query_size=6 query_shape=fully_connected db_n_labels=None findability=3
+========================================================================
+  query_findability_score=3: found a fully_connected Q=6 pattern with an estimated match ceiling of 486 (target met)
+
+  region=maryland  DB=3,000 (shape=scale_free)  Q=6 (shape=fully_connected)  edges=15  500 obj/kw  timeout=1800s
+  10 (cap)  0.9812s
+  10 (cap)  1.0033s
+  [ESPM] ...  10 (cap)  1.1333s
+
+========================================================================
+RUN: region=brazil db_size=1000 db_shape=mesh query_size=10 query_shape=mesh db_n_labels=None findability=None
+========================================================================
+
+  region=brazil  DB=1,000 (shape=mesh)  Q=10 (shape=mesh)  edges=20  100 obj/kw  timeout=1800s
+  0  0.3122s
+  0  0.1607s
+  [ESPM] ...  0  0.5353s
+
+========================================================================
+RUN: region=brazil db_size=2000 db_shape=scale_free query_size=8 query_shape=fully_connected db_n_labels=12 findability=None
+========================================================================
+  db_n_labels=12: source pool restricted from 94,005 to 57,300 objects (only the top-12 most frequent labels survive)
+
+  region=brazil  DB=2,000 (shape=scale_free, 12 labels)  Q=8 (shape=fully_connected)  edges=28  250 obj/kw  timeout=1800s
+  10 (cap)  1.7313s
+  10 (cap)  2.3202s
+  [ESPM] ...  10 (cap)  4.3156s
+
+========================================================================
+RUN: region=brazil db_size=3000 db_shape=fully_connected query_size=6 query_shape=scale_free db_n_labels=None findability=2
+========================================================================
+  query_findability_score=2: found a scale_free Q=6 pattern with an estimated match ceiling of 632 (target met)
+
+  region=brazil  DB=3,000 (shape=fully_connected)  Q=6 (shape=scale_free)  edges=9  500 obj/kw  timeout=1800s
+  10 (cap)  0.6450s
+  10 (cap)  0.7317s
+  [ESPM] ...  10 (cap)  0.8762s
+
+
+====================================================================================================
+SUMMARY
+====================================================================================================
+{'region': 'synthetic', 'db_size': 2000, 'db_shape': 'fully_connected', 'q_size': 10, 'q_shape': 'mesh', 'n_labels': None, 'findability_target': None, 'findability_estimate': None, 'findability_achieved': None, 'n_query_actual': 10, 'wall_s': 0.3, 'MPJ': (0, False), 'MSJ': (0, False), 'ESPM': (0, False)}
+{'region': 'synthetic', 'db_size': 3000, 'db_shape': 'scale_free', 'q_size': 8, 'q_shape': 'fully_connected', 'n_labels': None, 'findability_target': 2, 'findability_estimate': 0, 'findability_achieved': False, 'n_query_actual': 8, 'wall_s': 0.9, 'MPJ': (0, False), 'MSJ': (0, False), 'ESPM': (0, False)}
+{'region': 'maryland', 'db_size': 1000, 'db_shape': 'mesh', 'q_size': 12, 'q_shape': 'scale_free', 'n_labels': None, 'findability_target': None, 'findability_estimate': None, 'findability_achieved': None, 'n_query_actual': 12, 'wall_s': 1.4, 'MPJ': (0, False), 'MSJ': (0, False), 'ESPM': (0, False)}
+{'region': 'maryland', 'db_size': 2000, 'db_shape': 'fully_connected', 'q_size': 8, 'q_shape': 'mesh', 'n_labels': 10, 'findability_target': None, 'findability_estimate': None, 'findability_achieved': None, 'n_query_actual': 8, 'wall_s': 79.7, 'MPJ': (10, False), 'MSJ': (10, False), 'ESPM': (10, False)}
+{'region': 'maryland', 'db_size': 3000, 'db_shape': 'scale_free', 'q_size': 6, 'q_shape': 'fully_connected', 'n_labels': None, 'findability_target': 3, 'findability_estimate': 486, 'findability_achieved': True, 'n_query_actual': 6, 'wall_s': 5.5, 'MPJ': (10, False), 'MSJ': (10, False), 'ESPM': (10, False)}
+{'region': 'brazil', 'db_size': 1000, 'db_shape': 'mesh', 'q_size': 10, 'q_shape': 'mesh', 'n_labels': None, 'findability_target': None, 'findability_estimate': None, 'findability_achieved': None, 'n_query_actual': 10, 'wall_s': 2.8, 'MPJ': (0, False), 'MSJ': (0, False), 'ESPM': (0, False)}
+{'region': 'brazil', 'db_size': 2000, 'db_shape': 'scale_free', 'q_size': 8, 'q_shape': 'fully_connected', 'n_labels': 12, 'findability_target': None, 'findability_estimate': None, 'findability_achieved': None, 'n_query_actual': 8, 'wall_s': 10.0, 'MPJ': (10, False), 'MSJ': (10, False), 'ESPM': (10, False)}
+{'region': 'brazil', 'db_size': 3000, 'db_shape': 'fully_connected', 'q_size': 6, 'q_shape': 'scale_free', 'n_labels': None, 'findability_target': 2, 'findability_estimate': 632, 'findability_achieved': True, 'n_query_actual': 6, 'wall_s': 7.0, 'MPJ': (10, False), 'MSJ': (10, False), 'ESPM': (10, False)}

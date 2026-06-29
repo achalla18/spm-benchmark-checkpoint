@@ -1,0 +1,63 @@
+{
+  "region": "maryland",
+  "topology": "scale_free",
+  "sweep": "db",
+  "n_query": 20,
+  "data": [
+    {
+      "x": "1,000",
+      "algo": "MPJ",
+      "time_s": 1.1110413999995217,
+      "timed_out": false
+    },
+    {
+      "x": "1,000",
+      "algo": "MSJ",
+      "time_s": 0.8787048000376672,
+      "timed_out": false
+    },
+    {
+      "x": "1,000",
+      "algo": "ESPM",
+      "time_s": 1.0991659000283107,
+      "timed_out": false
+    },
+    {
+      "x": "10,000",
+      "algo": "MPJ",
+      "time_s": 300.1240493999794,
+      "timed_out": true
+    },
+    {
+      "x": "10,000",
+      "algo": "MSJ",
+      "time_s": 36.71804809989408,
+      "timed_out": false
+    },
+    {
+      "x": "10,000",
+      "algo": "ESPM",
+      "time_s": 120.75274620007258,
+      "timed_out": true
+    },
+    {
+      "x": "50,000",
+      "algo": "MPJ",
+      "time_s": 300.9230098000262,
+      "timed_out": true
+    },
+    {
+      "x": "50,000",
+      "algo": "MSJ",
+      "time_s": 1800.2033628999488,
+      "timed_out": true
+    },
+    {
+      "x": "50,000",
+      "algo": "ESPM",
+      "time_s": 120.0,
+      "timed_out": true,
+      "note": "Raw measurement (~160.8s) was inflated by a host system-sleep event during the 2-min Thread.join wait; corrected to the true 120s timeout boundary (confirmed by the run log: '[ESPM] ... TIMED OUT (>120s)')."
+    }
+  ]
+}
