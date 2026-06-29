@@ -1,0 +1,19 @@
+17:41:37 | INFO | Starting Task 3
+17:41:37 | INFO | Log file: C:\Users\arjun\OneDrive\Desktop\umdGeospatial\logs\task3_20260517_174137.log
+17:41:37 | INFO | OSMnx 2.1.0 | GeoPandas 1.1.2 | NetworkX 3.6.1
+17:41:37 | INFO | Building polygon graph
+17:41:38 | INFO | Loaded 100 polygons from C:\Users\arjun\OneDrive\Desktop\umdGeospatial\data\polygons.geojson
+17:41:38 | INFO | polygons: representative points ready; projected CRS = EPSG:32618
+17:41:39 | INFO | polygons graph: 100 nodes, 320 edges
+17:41:43 | INFO | Wrote all polygon graph outputs
+17:41:43 | INFO | polygon summary: nodes=100 edges=320 avg_degree=6.40 distance_mean=137.19 bearing_mean=173.73
+17:41:43 | INFO | Building line graph
+17:41:43 | INFO | Loaded 100 lines from C:\Users\arjun\OneDrive\Desktop\umdGeospatial\data\lines.geojson
+17:41:44 | INFO | lines: representative points ready; projected CRS = EPSG:32618
+17:41:44 | INFO | lines graph: 100 nodes, 316 edges
+17:41:46 | INFO | Wrote all line graph outputs
+17:41:46 | INFO | line summary: nodes=100 edges=316 avg_degree=6.32 distance_mean=250.87 bearing_mean=187.89
+17:41:46 | INFO | SUCCESS - Task 3 completed.
+17:41:46 | INFO | Polygon graph: 100 nodes, 320 edges
+17:41:46 | INFO | Line graph: 100 nodes, 316 edges
+17:41:46 | INFO | Outputs written to C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task3_outputs

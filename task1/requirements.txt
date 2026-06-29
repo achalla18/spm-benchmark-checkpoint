@@ -1,0 +1,15 @@
+# Core geospatial benchmark dependencies
+osmnx>=2.0,<3.0
+geopandas>=1.0
+shapely>=2.0
+pandas
+
+# Graph / analysis / visualization stack used by later tasks
+networkx
+numpy
+matplotlib
+scikit-learn
+
+# Optional / environment-dependent helpers used by some scripts
+pyogrio
+rtree

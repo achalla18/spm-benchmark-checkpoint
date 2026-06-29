@@ -1,0 +1,44 @@
+17:35:12 | INFO    | Task 2 started
+17:35:12 | INFO    | Log file: C:\Users\arjun\OneDrive\Desktop\umdGeospatial\logs\task2_20260517T213512Z.log
+17:35:12 | INFO    | OSMnx version: 2.1.0
+17:35:12 | INFO    | GeoPandas version: 1.1.2
+17:35:12 | INFO    | NetworkX version: 3.6.1
+17:35:13 | INFO    | Loaded 100 rows from C:\Users\arjun\OneDrive\Desktop\umdGeospatial\data\points.geojson
+17:35:13 | INFO    | Point validation passed: exactly 100 Point geometries
+17:35:13 | INFO    | Using projected CRS for distance: EPSG:32618
+17:35:13 | INFO    | Created 325 unique nearest-neighbor edges
+17:35:13 | INFO    | Graph created: 100 nodes, 325 edges
+17:35:13 | INFO    | Added bearings using OSMnx
+17:35:13 | INFO    | Graph validation passed
+17:35:13 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task2_outputs\point_graph_nodes.csv
+17:35:13 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task2_outputs\point_graph_edges.csv
+17:35:13 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task2_outputs\point_graph.graphml
+17:35:13 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task2_outputs\point_graph.gpickle
+17:35:14 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task2_outputs\point_graph_preview.png
+17:35:14 | INFO    | ============================================================
+17:35:14 | INFO    | TASK 2 SUMMARY
+17:35:14 | INFO    | Nodes: 100
+17:35:14 | INFO    | Edges: 325
+17:35:14 | INFO    | Average degree: 6.50
+17:35:14 | INFO    | Projected CRS used for Euclidean distance: EPSG:32618
+17:35:14 | INFO    | Euclidean distance m: min=2.13 mean=1304.81 max=5873.13
+17:35:14 | INFO    | Bearing degrees: min=0.55 mean=168.09 max=359.03
+17:35:14 | INFO    | First 10 edges:
+17:35:14 | INFO    |   point_0001 -> point_0030 | 111.2 m | 209.3 deg | rank 1
+17:35:14 | INFO    |   point_0001 -> point_0068 | 111.5 m | 212.8 deg | rank 2
+17:35:14 | INFO    |   point_0001 -> point_0029 | 113.6 m | 220.6 deg | rank 3
+17:35:14 | INFO    |   point_0001 -> point_0028 | 116.0 m | 225.8 deg | rank 4
+17:35:14 | INFO    |   point_0001 -> point_0027 | 117.9 m | 229.3 deg | rank 5
+17:35:14 | INFO    |   point_0065 -> point_0001 | 445.7 m | 133.0 deg | rank 3
+17:35:14 | INFO    |   point_0002 -> point_0034 | 1207.1 m | 137.1 deg | rank 1
+17:35:14 | INFO    |   point_0002 -> point_0035 | 1213.6 m | 136.9 deg | rank 2
+17:35:14 | INFO    |   point_0002 -> point_0033 | 1220.5 m | 136.8 deg | rank 3
+17:35:14 | INFO    |   point_0002 -> point_0032 | 1249.4 m | 136.5 deg | rank 4
+17:35:14 | INFO    | Outputs:
+17:35:14 | INFO    |   C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task2_outputs\point_graph_nodes.csv
+17:35:14 | INFO    |   C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task2_outputs\point_graph_edges.csv
+17:35:14 | INFO    |   C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task2_outputs\point_graph.graphml
+17:35:14 | INFO    |   C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task2_outputs\point_graph.gpickle
+17:35:14 | INFO    |   C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task2_outputs\point_graph_preview.png
+17:35:14 | INFO    | SUCCESS - Task 2 completed. Point graph: 100 nodes, 325 edges.
+17:35:14 | INFO    | ============================================================

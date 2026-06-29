@@ -1,0 +1,24 @@
+17:42:31 | INFO    | Task 4 started
+17:42:31 | INFO    | Log file: C:\Users\arjun\OneDrive\Desktop\umdGeospatial\logs\task4_20260517T214231Z.log
+17:42:31 | INFO    | Versions: geopandas=1.1.2 shapely=2.1.2 networkx=3.6.1 pandas=2.3.3
+17:42:31 | INFO    | QQESPM toporel.py not found. Using Shapely fallback functions.
+17:42:33 | INFO    | Loaded 100 point geometries from C:\Users\arjun\OneDrive\Desktop\umdGeospatial\data\points.geojson
+17:42:33 | INFO    | Loaded 100 line geometries from C:\Users\arjun\OneDrive\Desktop\umdGeospatial\data\lines.geojson
+17:42:33 | INFO    | Loaded 100 polygon geometries from C:\Users\arjun\OneDrive\Desktop\umdGeospatial\data\polygons.geojson
+17:42:33 | INFO    | Combined dataset: 300 total nodes
+17:42:33 | INFO    | Node counts: {'point': 100, 'line': 100, 'polygon': 100}
+17:42:33 | INFO    | Candidate pairs: 292 bbox/intersection pairs
+17:42:34 | INFO    | Created 1482 topology edges
+17:42:34 | INFO    | Relationship counts: {'intersects': 584, 'touches': 250, 'coveredby': 155, 'covers': 155, 'within': 144, 'contains': 144, 'crosses': 38, 'overlaps': 10, 'equals': 2}
+17:42:35 | INFO    | Graph built: 300 nodes, 1482 directed edges
+17:42:35 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task4_outputs\topology_nodes.csv
+17:42:35 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task4_outputs\topology_nodes.geojson
+17:42:35 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task4_outputs\topology_edges.csv
+17:42:38 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task4_outputs\topology_edges.geojson
+17:42:39 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task4_outputs\topology_graph.graphml
+17:42:39 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task4_outputs\topology_graph.gpickle
+17:42:39 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task4_outputs\topology_summary.json
+17:42:43 | INFO    | Wrote C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task4_outputs\topology_preview.png
+17:42:43 | INFO    | SUCCESS - Task 4 completed.
+17:42:43 | INFO    | Topology graph: 300 nodes, 1482 topology edges.
+17:42:43 | INFO    | Outputs written to C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task4_outputs

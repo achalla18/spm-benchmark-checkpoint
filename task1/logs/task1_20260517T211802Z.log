@@ -1,0 +1,74 @@
+17:18:02 | INFO | Writing log to C:\Users\arjun\OneDrive\Desktop\umdGeospatial\logs\task1_20260517T211802Z.log
+17:18:02 | INFO | OSMnx version: 2.1.0
+17:18:02 | INFO | GeoPandas version: 1.1.2
+17:18:02 | INFO | ######################################################################
+17:18:02 | INFO | TASK 1 - OSM raw feature extraction
+17:18:02 | INFO | Place: Monrovia, Maryland, USA
+17:18:02 | INFO | Target count per bucket: 100
+17:18:02 | INFO | ######################################################################
+17:18:02 | INFO | ======================================================================
+17:18:02 | INFO | Collecting points
+17:18:12 | INFO | points place query returned 9 raw rows
+17:18:12 | INFO | Geometry cleanup: started with 9, repaired 0, kept 3 allowed geometries
+17:18:12 | INFO | points after place query: 3 valid rows
+17:18:12 | INFO | points bbox expansion 1/8
+17:18:17 | INFO | points bbox query returned 47 raw rows
+17:18:17 | INFO | Geometry cleanup: started with 47, repaired 0, kept 25 allowed geometries
+17:18:17 | INFO | points accumulated 25 valid rows
+17:18:17 | INFO | points bbox expansion 2/8
+17:18:22 | INFO | points bbox query returned 184 raw rows
+17:18:23 | INFO | Geometry cleanup: started with 184, repaired 0, kept 82 allowed geometries
+17:18:23 | INFO | points accumulated 82 valid rows
+17:18:23 | INFO | points bbox expansion 3/8
+17:18:29 | INFO | points bbox query returned 641 raw rows
+17:18:29 | INFO | Geometry cleanup: started with 641, repaired 0, kept 231 allowed geometries
+17:18:29 | INFO | points accumulated 231 valid rows
+17:18:29 | INFO | Saved points GeoJSON: C:\Users\arjun\OneDrive\Desktop\umdGeospatial\data\points.geojson
+17:18:29 | INFO | Saved points CSV: C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task1_outputs\points.csv
+17:18:29 | INFO | ----------------------------------------------------------------------
+17:18:29 | INFO | points rows: 100
+17:18:29 | INFO | points geometry types: {'Point': 100}
+17:18:30 | INFO | points memory usage: 0.573 MB
+17:18:30 | INFO | points sample rows:
+benchmark_id source_type           osm_id                  name geometry_type
+  point_0001       point node/10153747077 Sloan School of Music         Point
+  point_0002       point node/10288723085                   NaN         Point
+  point_0003       point node/10301299257                   NaN         Point
+17:18:30 | INFO | ======================================================================
+17:18:30 | INFO | Collecting lines
+17:18:38 | INFO | lines place query returned 521 raw rows
+17:18:38 | INFO | Geometry cleanup: started with 521, repaired 0, kept 375 allowed geometries
+17:18:38 | INFO | lines after place query: 375 valid rows
+17:18:38 | INFO | Saved lines GeoJSON: C:\Users\arjun\OneDrive\Desktop\umdGeospatial\data\lines.geojson
+17:18:38 | INFO | Saved lines CSV: C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task1_outputs\lines.csv
+17:18:38 | INFO | ----------------------------------------------------------------------
+17:18:38 | INFO | lines rows: 100
+17:18:38 | INFO | lines geometry types: {'LineString': 100}
+17:18:38 | INFO | lines memory usage: 0.172 MB
+17:18:38 | INFO | lines sample rows:
+benchmark_id source_type         osm_id                name geometry_type
+   line_0001        line way/1024695681 Emerald Crown Drive    LineString
+   line_0002        line way/1024695682 Emerald Crown Drive    LineString
+   line_0003        line way/1121960811         Tavern Mews    LineString
+17:18:38 | INFO | ======================================================================
+17:18:38 | INFO | Collecting polygons
+17:18:48 | INFO | polygons place query returned 491 raw rows
+17:18:48 | INFO | Geometry cleanup: started with 491, repaired 0, kept 370 allowed geometries
+17:18:48 | INFO | polygons after place query: 370 valid rows
+17:18:48 | INFO | Saved polygons GeoJSON: C:\Users\arjun\OneDrive\Desktop\umdGeospatial\data\polygons.geojson
+17:18:48 | INFO | Saved polygons CSV: C:\Users\arjun\OneDrive\Desktop\umdGeospatial\task1_outputs\polygons.csv
+17:18:48 | INFO | ----------------------------------------------------------------------
+17:18:48 | INFO | polygons rows: 100
+17:18:48 | INFO | polygons geometry types: {'Polygon': 100}
+17:18:48 | INFO | polygons memory usage: 0.147 MB
+17:18:48 | INFO | polygons sample rows:
+benchmark_id source_type            osm_id      name geometry_type
+polygon_0001     polygon relation/16132628 Landsdale       Polygon
+polygon_0002     polygon    way/1024695683       NaN       Polygon
+polygon_0003     polygon    way/1101658181       NaN       Polygon
+17:18:48 | INFO | ======================================================================
+17:18:48 | INFO | Final counts:
+17:18:48 | INFO |   points   : 100
+17:18:48 | INFO |   lines    : 100
+17:18:48 | INFO |   polygons : 100
+17:18:48 | INFO | SUCCESS - all three buckets contain exactly 100 valid features.

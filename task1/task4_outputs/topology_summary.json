@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-05-17T21:42:39.459697+00:00",
+  "total_nodes": 300,
+  "total_edges": 1482,
+  "node_counts_by_source_type": {
+    "point": 100,
+    "line": 100,
+    "polygon": 100
+  },
+  "edge_counts_by_relationship": {
+    "intersects": 584,
+    "touches": 250,
+    "coveredby": 155,
+    "covers": 155,
+    "within": 144,
+    "contains": 144,
+    "crosses": 38,
+    "overlaps": 10,
+    "equals": 2
+  },
+  "edge_counts_by_source_target_type": {
+    "line->line": 312,
+    "line->polygon": 321,
+    "polygon->line": 321,
+    "polygon->polygon": 528
+  },
+  "include_disjoint": false,
+  "method_used": "shapely_fallback",
+  "qqespm_toporel_imported": false,
+  "input_files": [
+    "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\data\\points.geojson",
+    "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\data\\lines.geojson",
+    "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\data\\polygons.geojson"
+  ],
+  "output_files": {
+    "nodes_csv": "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\task4_outputs\\topology_nodes.csv",
+    "nodes_geojson": "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\task4_outputs\\topology_nodes.geojson",
+    "edges_csv": "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\task4_outputs\\topology_edges.csv",
+    "edges_geojson": "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\task4_outputs\\topology_edges.geojson",
+    "graphml": "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\task4_outputs\\topology_graph.graphml",
+    "gpickle": "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\task4_outputs\\topology_graph.gpickle",
+    "summary": "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\task4_outputs\\topology_summary.json",
+    "preview": "C:\\Users\\arjun\\OneDrive\\Desktop\\umdGeospatial\\task4_outputs\\topology_preview.png"
+  }
+}
