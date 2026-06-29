@@ -1,0 +1,62 @@
+{
+  "region": "maryland",
+  "topology": "scale_free",
+  "sweep": "db",
+  "n_query": 20,
+  "data": [
+    {
+      "x": "1,000",
+      "algo": "MPJ",
+      "time_s": 0.7974490999476984,
+      "timed_out": false
+    },
+    {
+      "x": "1,000",
+      "algo": "MSJ",
+      "time_s": 0.6744911000132561,
+      "timed_out": false
+    },
+    {
+      "x": "1,000",
+      "algo": "ESPM",
+      "time_s": 1.6087065000319853,
+      "timed_out": false
+    },
+    {
+      "x": "5,000",
+      "algo": "MPJ",
+      "time_s": 300.172106300015,
+      "timed_out": true
+    },
+    {
+      "x": "5,000",
+      "algo": "MSJ",
+      "time_s": 7.845191900036298,
+      "timed_out": false
+    },
+    {
+      "x": "5,000",
+      "algo": "ESPM",
+      "time_s": 120.21889680007007,
+      "timed_out": true
+    },
+    {
+      "x": "10,000",
+      "algo": "MPJ",
+      "time_s": 300.2199027000461,
+      "timed_out": true
+    },
+    {
+      "x": "10,000",
+      "algo": "MSJ",
+      "time_s": 44.514177400036715,
+      "timed_out": false
+    },
+    {
+      "x": "10,000",
+      "algo": "ESPM",
+      "time_s": 121.09286330000032,
+      "timed_out": true
+    }
+  ]
+}

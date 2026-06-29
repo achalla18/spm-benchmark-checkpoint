@@ -1,0 +1,63 @@
+{
+  "region": "synthetic",
+  "sweep": "db_shape",
+  "db_size": 10000,
+  "n_query": 20,
+  "query_shape": "fully_connected",
+  "data": [
+    {
+      "x": "fully_connected",
+      "algo": "MPJ",
+      "time_s": 60.75035669980571,
+      "timed_out": false
+    },
+    {
+      "x": "fully_connected",
+      "algo": "MSJ",
+      "time_s": 57.81875390000641,
+      "timed_out": false
+    },
+    {
+      "x": "fully_connected",
+      "algo": "ESPM",
+      "time_s": 120.18037989991717,
+      "timed_out": true
+    },
+    {
+      "x": "scale_free",
+      "algo": "MPJ",
+      "time_s": 87.71881360001862,
+      "timed_out": false
+    },
+    {
+      "x": "scale_free",
+      "algo": "MSJ",
+      "time_s": 67.98135760007426,
+      "timed_out": false
+    },
+    {
+      "x": "scale_free",
+      "algo": "ESPM",
+      "time_s": 120.65769579983316,
+      "timed_out": true
+    },
+    {
+      "x": "mesh",
+      "algo": "MPJ",
+      "time_s": 87.55110099981539,
+      "timed_out": false
+    },
+    {
+      "x": "mesh",
+      "algo": "MSJ",
+      "time_s": 51.970925100147724,
+      "timed_out": false
+    },
+    {
+      "x": "mesh",
+      "algo": "ESPM",
+      "time_s": 120.55053690006025,
+      "timed_out": true
+    }
+  ]
+}
